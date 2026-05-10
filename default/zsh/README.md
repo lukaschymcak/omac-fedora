@@ -3,7 +3,7 @@ Omarchy shell configuration for Zsh shell.
 ## Install
 ```bash
 # Install the package
-sudo pacman -S omarchy-zsh
+sudo dnf install -y zsh
 
 # Setup zsh (optional: auto-launch from bash)
 omarchy-setup-zsh
@@ -33,7 +33,7 @@ User customizations in `~/.zshrc` take precedence over system defaults.
 ## Uninstall
 
 ```bash
-sudo pacman -R omarchy-zsh
+sudo dnf remove -y zsh
 ```
 
 To restore bash, copy a backup to `~/.bashrc` (backups are saved as `.bashrc.backup-*`).

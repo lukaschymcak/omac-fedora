@@ -1,15 +1,12 @@
 #!/bin/bash
 
-# Soft abort: warn, but allow user to continue or skip with a clear message
+# Hard abort: Fedora Asahi fresh installs must stop on unsupported systems
 abort() {
   echo -e "\e[31m[Omarchy] Requirement not met: $1\e[0m"
   echo
-  gum confirm "Proceed anyway? (Not recommended. You may encounter issues and support may not be available.)" || {
-    echo -e "\e[33m[Omarchy] Installation aborted. Please review the requirement above.\e[0m"
-    echo -e "For help, contact @tiredkebab on X (Twitter)."
-    exit 1
-  }
-  echo -e "\e[33m[Omarchy] Continuing at your own risk...\e[0m"
+  echo -e "\e[33m[Omarchy] Installation aborted. Please review the requirement above.\e[0m"
+  echo -e "For help, contact @tiredkebab on X (Twitter)."
+  exit 1
 }
 
 

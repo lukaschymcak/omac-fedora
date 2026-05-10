@@ -17,7 +17,7 @@ fi
 # Check if gum is installed
 if ! command -v gum &>/dev/null; then
   echo "Error: gum is not installed. Please install it first:"
-  echo "  sudo pacman -S gum"
+  echo "  sudo dnf install -y gum"
   exit 1
 fi
 

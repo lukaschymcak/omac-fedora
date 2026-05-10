@@ -58,7 +58,7 @@ if ! grep -q "asahi" /proc/version 2>/dev/null; then
 fi
 
 echo -e "\n🐧 Detected: \e[34mFedora Asahi Remix\e[0m"
-OMARCHY_BRANCH="${OMARCHY_REF:-fedora}"
+OMARCHY_BRANCH="${OMARCHY_REF:-main}"
 
 echo -e "\n📦 Installing Omarchy for: \e[32m$OMARCHY_BRANCH\e[0m"
 

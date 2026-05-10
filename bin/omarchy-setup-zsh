@@ -15,7 +15,7 @@ BASHRC_DEFAULT="${HOME}/.local/share/omarchy/default/bashrc"
 # Check if zsh is installed
 if ! command -v zsh &> /dev/null; then
     echo "Error: zsh is not installed. Please install it first:"
-    echo "  yay -S zsh"
+    echo "  sudo dnf install -y zsh"
     exit 1
 fi
 
